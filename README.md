@@ -8,15 +8,27 @@ A blurry photo of your child's first steps may be worth keeping even if you woul
 
 You'll need Git and Codex with Computer Use access to Apple Photos on macOS. To change ratings, Codex must be able to read and set stars in Photos.
 
-For a new installation, run this in Terminal.
+### Install with npx (recommended)
+
+With Node.js and npm installed, run this in Terminal.
+
+```sh
+npx skills add liewcf/rate-photos
+```
+
+Make sure **Codex** is selected. Choose **Global** to use the skill across projects or **Project** to install it in the current directory only. Keep **Symlink** selected and confirm the installation.
+
+### Manual installation with Git
+
+If you prefer to skip npm, clone the skill directly into your personal skills folder.
 
 ```sh
 git clone https://github.com/liewcf/rate-photos.git ~/.agents/skills/rate-photos
 ```
 
-Start a new Codex chat and type `$rate-photos`. If the skill doesn't appear, restart Codex.
-
 ## Try a shortlist first
+
+Start a new Codex chat and type `$rate-photos`. If the skill doesn't appear, restart Codex.
 
 Replace `My Trip` with the exact name of your album. If two albums share a name, include the folder path.
 
