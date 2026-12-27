@@ -93,11 +93,20 @@ pass changes stars.** Applying approved results is a separate action.
   including both contenders when sharpness could decide a tie. Zoom in on
   every potential 5★ before deciding. If the preview cannot support the
   required inspection, mark it `UNREVIEWED`, leave it unchanged and retry.
-- Before each change check the requested pass, eligibility, current rating
-  and single selected photo. Record the proposal first. Use native stars
-  only, then read back the rating on the same photo. Do not rewrite unchanged
-  ratings. On failed verification, stop and record the uncertain item. Recheck
-  it before resuming. Never blindly repeat a change.
+- Before each authorized change, check the pass, eligibility and album.
+  Match the single selected photo to the worklist and read its current
+  native rating in Photos. Record the proposal first. Skip unchanged ratings.
+- With Photos frontmost and the single-photo viewer focused, press the
+  shortcut for the target rating once. Use `Option+1` for 1★, `Option+2`
+  for 2★, `Option+3` for 3★, `Option+4` for 4★ and `Option+5` for 5★.
+  If focus or selection is uncertain, or an editor, text field or dialog
+  is active, pause without sending keys.
+- Immediately confirm the same photo is still the only selection and read
+  the new rating from the Photos toolbar or the checked item in Set Rating.
+  Log it as verified only if it matches the target. If the photo changes,
+  the rating differs or verification is unclear, stop all writes and record
+  the uncertainty. Recheck that item before resuming. Never blindly repeat
+  a shortcut.
 - Preserve Favorites, edits, other metadata, album membership and order.
   Never delete, hide, merge, export, upload, edit or access the Photos
   library database directly. Never substitute keywords or Favorites for stars.

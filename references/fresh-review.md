@@ -45,8 +45,9 @@ that approval.
 
 Apply only the exact approved differences in original order. Skip unchanged
 and verified items. Recheck the album, single selected photo and native stars
-against the saved original. Flag and skip conflicts. Set the approved final
-rating directly, verify it on that photo and log the result separately.
+against the saved original. Flag and skip conflicts. Use the shortcut and
+verification steps in [Inspect and verify](../SKILL.md#inspect-and-verify)
+to set the approved final rating directly. Log the result separately.
 
 If verification fails, record the uncertainty and stop. On resume recheck
 that item first. Keep all writes paused until verification is reliable.
