@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rate Apple Photos"
+  short_description: "Rate photos in three passes or make a separate shortlist"
+  default_prompt: "$rate-photos \"[Album name]\" pass [1, 2 or 3]"
